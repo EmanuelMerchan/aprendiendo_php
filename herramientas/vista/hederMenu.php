@@ -64,18 +64,7 @@
 										<ul class="nav flex-column ms-4 small">
 											<li><a class="nav-link text-white-50" href="areas.php">Áreas</a></li>
 											<li><a class="nav-link text-white-50" href="rol.php">Roles</a></li>
-										</ul>
-									</div>
-								</li>
-
-								<li class="nav-item">
-									<a class="nav-link text-white d-flex align-items-center gap-2" href="#subReportes" role="button" data-bs-toggle="collapse" aria-expanded="false" aria-controls="subReportes">
-										<i class="bi bi-bar-chart"></i> Reportes <i class="bi bi-chevron-down ms-auto small"></i>
-									</a>
-									<div class="collapse" id="subReportes" data-bs-parent="#listaMenu">
-										<ul class="nav flex-column ms-4 small">
-											<li><a class="nav-link text-white-50" href="#"></a></li>
-											<li><a class="nav-link text-white-50" href="#"></a></li>
+											<li><a class="nav-link text-white-50" href="tipo_doc.php">Tipos de documento</a></li>
 										</ul>
 									</div>
 								</li>
