@@ -65,6 +65,7 @@
 											<li><a class="nav-link text-white-50" href="areas.php">Áreas</a></li>
 											<li><a class="nav-link text-white-50" href="rol.php">Roles</a></li>
 											<li><a class="nav-link text-white-50" href="tipo_doc.php">Tipos de documento</a></li>
+											<li><a class="nav-link text-white-50" href="jornadas.php">Jornadas</a></li>
 										</ul>
 									</div>
 								</li>
